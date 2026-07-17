@@ -1,0 +1,99 @@
+@ApiProject_HostAddress = http://localhost:5271
+
+GET {{ApiProject_HostAddress}}
+Accept: application/json
+
+###
+GET http://localhost:5271/
+###
+
+
+
+
+### Root endpoint (no token required)
+GET http://localhost:5271/
+Accept: application/json
+
+### Get all users (requires token)
+GET http://localhost:5271/all-Users
+Authorization: Bearer my-secret-token
+Accept: application/json
+
+### Get a single user by ID (requires token)
+GET http://localhost:5271/User/1
+Authorization: Bearer my-secret-token
+Accept: application/json
+
+### Add a new user (requires token)
+POST http://localhost:5271/post
+Authorization: Bearer my-secret-token
+Content-Type: application/json
+
+{
+  "name": "ALI",
+  "age": 25
+}
+
+### Update user age (requires token)
+PUT http://localhost:5000/update/age?id=1&age=30
+Authorization: Bearer my-secret-token
+Accept: application/json
+
+### Delete a user (requires token)
+DELETE http://localhost:5000/delete?id=2
+Authorization: Bearer my-secret-token
+Accept: application/json
+
+
+
+
+
+
+
+
+
+
+
+###
+
+
+
+
+
+
+GET http://localhost:5271/User/3
+
+###
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+###
+POST http://localhost:5271/post
+Content-Type: application/json
+
+{ 
+    "name": "Mursaleen",
+    "age": 22
+}
+
+###
+PUT http://localhost:5271/update/age?id=1&age=25
+
+
+
+###
+DELETE http://localhost:5271/delete/?id=3
